@@ -1,0 +1,3 @@
+for svc in bluetooth ModemManager atop colord packagekit smartmontools haveged power-profiles-daemon docker containerd nessusd; do
+  sudo systemctl disable --now $svc 2>/dev/null
+done
